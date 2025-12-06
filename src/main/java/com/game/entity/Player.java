@@ -9,11 +9,15 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Column;
 import jakarta.persistence.Enumerated;
 import jakarta.persistence.EnumType;
-
+import jakarta.persistence.NamedQueries;
+import jakarta.persistence.NamedQuery;
 
 
 @Entity
 @Table(name = "player", schema = "rpg")
+@NamedQueries({
+        @NamedQuery(name = "Player_getAllCount", query = "SELECT count(p) FROM Player p")
+})
 public class Player {
 
     @Id
