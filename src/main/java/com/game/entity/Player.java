@@ -130,4 +130,20 @@ public class Player {
     public void setLevel(Integer level) {
         this.level = level;
     }
+
+    public Long getExperience() {
+        return experience;
+    }
+
+    public void setExperience(Long experience) {
+        this.experience = experience;
+    }
+
+    public Long getUntilNextLevel() {
+        return untilNextLevel;
+    }
+
+    public void setUntilNextLevel(Long untilNextLevel) {
+        this.untilNextLevel = untilNextLevel;
+    }
 }
